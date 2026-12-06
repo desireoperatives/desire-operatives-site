@@ -1,0 +1,4 @@
+# Desire Operatives · RCC
+# Withdrawn records are not for indexing.
+User-agent: *
+Disallow: /qcc/panel-0088/
